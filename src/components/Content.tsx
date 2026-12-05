@@ -17,9 +17,9 @@ export const Content = () => {
       <Paragraph>
         Sou Desenvolvedor Full Stack Sênior com foco em Front-end, com mais de{" "}
         {calcExperienceYears()} anos de experiência em desenvolvimento web e
-        background em UI/UX Design. Hoje mantenho mais de 70 aplicações em
-        produção na Big Cupom, atendendo mais de 8 milhões de cadastros e picos
-        de 15 mil usuários simultâneos.
+        background em UI/UX Design. Na AdClick Brasil (Impacting Group),
+        mantive mais de 70 aplicações em produção, atendendo mais de 8 milhões
+        de cadastros e picos de 15 mil usuários simultâneos.
       </Paragraph>
       <Paragraph>
         Meu diferencial está na combinação entre engenharia e design. Além de

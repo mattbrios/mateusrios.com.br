@@ -18,25 +18,6 @@ interface Experience {
 
 const data: Experience[] = [
   {
-    company: "Big Cupom",
-    positions: [
-      {
-        title: "Desenvolvedor Full Stack Sênior (foco em Front-end & UI/UX)",
-        period: "Junho 2018 aos dias atuais",
-        locale: "Remoto - São Paulo, SP / Itajubá, MG",
-        achievements: [
-          "Arquitetura e evolução de 70+ aplicações full stack com React, Next.js, Node.js e TypeScript, para uma base de 8M+ cadastros, com picos de 15 mil usuários simultâneos.",
-          "Desenvolvimento assistido por IA com Claude Code na implementação de features, refatoração, testes, code review e documentação.",
-          "Automação de CI/CD (Vercel e AWS Amplify), reduzindo em 66% o tempo de release.",
-          "Criação e manutenção de Design Systems e padrões de UI para múltiplos produtos, reduzindo em 25% o tempo de desenvolvimento.",
-          "Testes automatizados com Jest e React Testing Library, reduzindo em 33% os bugs em produção.",
-          "Entrega ponta a ponta: do wireframe e protótipo à implementação front-end e back-end (Node.js, APIs REST).",
-          "Code review, definição de padrões técnicos e decisões de arquitetura.",
-        ],
-      },
-    ],
-  },
-  {
     company: "Brios 3D",
     summary:
       "Negócio próprio de impressão 3D, onde conduzo a operação e o desenvolvimento do produto digital.",
@@ -50,6 +31,25 @@ const data: Experience[] = [
           "Back-end em Node.js e NestJS com TypeScript strict, PostgreSQL e Docker; front-end em React e Next.js.",
           "Adoção de Spec Driven Development com Claude Code, partindo de especificações detalhadas para guiar a implementação e a geração de testes.",
           "Criação de suíte de testes automatizados unitários com Vitest e testes E2E com Playwright.",
+        ],
+      },
+    ],
+  },
+  {
+    company: "AdClick Brasil - Impacting Group",
+    positions: [
+      {
+        title: "Desenvolvedor Full Stack Sênior (foco em Front-end & UI/UX)",
+        period: "Junho 2018 - Novembro 2026 · 8 anos 5 meses",
+        locale: "Remoto - São Paulo, SP / Itajubá, MG",
+        achievements: [
+          "Arquitetura e evolução de 70+ aplicações full stack com React, Next.js, Node.js e TypeScript, para uma base de 8M+ cadastros, com picos de 15 mil usuários simultâneos.",
+          "Desenvolvimento assistido por IA com Claude Code na implementação de features, refatoração, testes, code review e documentação.",
+          "Automação de CI/CD (Vercel e AWS Amplify), reduzindo em 66% o tempo de release.",
+          "Criação e manutenção de Design Systems e padrões de UI para múltiplos produtos, reduzindo em 25% o tempo de desenvolvimento.",
+          "Testes automatizados com Jest e React Testing Library, reduzindo em 33% os bugs em produção.",
+          "Entrega ponta a ponta: do wireframe e protótipo à implementação front-end e back-end (Node.js, APIs REST).",
+          "Code review, definição de padrões técnicos e decisões de arquitetura.",
         ],
       },
     ],
