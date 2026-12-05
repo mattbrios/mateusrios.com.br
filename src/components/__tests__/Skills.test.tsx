@@ -17,6 +17,8 @@ describe("Skills", () => {
       screen.getByRole("heading", { name: "Backend e Arquitetura" })
     ).toBeInTheDocument();
     expect(screen.getByText("Node.js")).toBeInTheDocument();
+    expect(screen.getByText("C#")).toBeInTheDocument();
+    expect(screen.getByText("ASP.NET Core")).toBeInTheDocument();
   });
 
   it("renders the languages section", () => {

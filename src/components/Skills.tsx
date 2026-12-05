@@ -38,6 +38,12 @@ const skillCategories: SkillCategory[] = [
       "Node.js",
       "NestJS",
       "Express",
+      "C#",
+      ".NET",
+      "ASP.NET Core",
+      "Dependency Injection",
+      "Middlewares",
+      "Swagger / OpenAPI",
       "APIs RESTful",
       "Microsserviços",
       "Sails.js",
@@ -54,6 +60,11 @@ const skillCategories: SkillCategory[] = [
       "Claude Code",
       "Spec Driven Development (SDD)",
       "Desenvolvimento assistido por IA",
+      "Prompt Engineering",
+      "Context Engineering",
+      "AI Agents",
+      "MCP",
+      "AI Testing & Evaluation",
     ],
   },
   {
@@ -149,9 +160,7 @@ export const Skills = () => {
     <div className="my-8 text-left">
       {skillCategories.map((category) => (
         <div key={category.title} className="mb-6">
-          <h4 className="uppercase text-sm font-bold mb-2">
-            {category.title}
-          </h4>
+          <h4 className="uppercase text-sm font-bold mb-2">{category.title}</h4>
           <SkillTags items={category.items} />
         </div>
       ))}
